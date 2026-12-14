@@ -1,0 +1,8 @@
+{
+  "name": "Remix PHC SmartCare",
+  "description": "AI-Powered Healthcare Document Management System for Primary Health Centres featuring digital patient records, OCR scanning, Gemini medical report simplification, and automated register generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
